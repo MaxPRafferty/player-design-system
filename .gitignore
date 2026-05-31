@@ -25,6 +25,16 @@ sessions/
 # Environment
 .env
 
+# Generated artifacts
+transcripts/*.jsonl
+transcripts/*.state.json
+feedback/*.md
+feedback/*.patches.md
+
+# Rulebooks are private content
+rules/*
+!rules/.gitkeep
+
 # IDE
 .vscode/
 .idea/
